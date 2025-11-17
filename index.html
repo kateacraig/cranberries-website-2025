@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cranberries Cafe - Fresh & Healthy Food | Johnson City, TN</title>
+    <meta
+      name="description"
+      content="Cranberries Cafe offers fresh, healthy food in Johnson City, TN. Famous for our Four Cheese Quiche, Chicken Salad, and Tomato Bisque. Dine-in, carry-out, and catering available."
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="header-content">
+          <div class="logo">
+            <img src="images/logo.jpg" alt="Cranberries Cafe Logo" />
+          </div>
+          <nav class="nav">
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">Our Story</a></li>
+              <li><a href="#menu">Menu</a></li>
+              <li><a href="#catering">Catering</a></li>
+              <li><a href="#reviews">Reviews</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+          <button class="mobile-menu-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-left">
+            <h1>Welcome to Cranberries Cafe</h1>
+            <p class="tagline">
+              The same great food Johnson City has always trusted.
+            </p>
+            <p class="hero-description">
+              Serving fresh, healthy food made in small batches. Known for our
+              delicious Four Cheese Quiche, Oriental Noodle Salad, Tomato Bisque
+              Soup, and Chicken Salad.
+            </p>
+            <div class="hero-buttons">
+              <a href="#contact" class="btn btn-primary">Visit Us</a>
+              <a href="tel:4232828765" class="btn btn-secondary"
+                >Call (423) 282-8765</a
+              >
+              <a
+                href="https://www.doordash.com/en/store/cranberries-johnson-city-29728580/38240388/?srsltid=AfmBOooj8qJtDGfmSKsNVpn7T8NOupfegtujwviuslCL8YaaS-w11ze7"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-outline"
+                >Order on DoorDash</a
+              >
+            </div>
+            <div class="hours">
+              <h3>Hours</h3>
+              <p>Monday - Friday: 11:00 AM - 3:00 PM</p>
+            </div>
+          </div>
+          <div class="hero-right">
+            <div class="signature-dishes">
+              <h2>Signature Dishes</h2>
+              <div class="carousel-container">
+                <div class="carousel" id="dishesCarousel">
+                  <div class="carousel-item active">
+                    <img
+                      src="images/four-cheese-quiche-and-side.jpg"
+                      alt="Four Cheese Quiche with Oriental Noodle Salad"
+                    />
+                    <h3>Four Cheese Quiche</h3>
+                    <p>
+                      Our most popular dish - rich, creamy, and made fresh daily
+                    </p>
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/tomato-bisque.jpg"
+                      alt="Tomato Bisque Soup"
+                    />
+                    <h3>Tomato Bisque</h3>
+                    <p>Our second best seller - creamy tomato soup with dill</p>
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/chicken-salad-croissant-and-fruit.jpg"
+                      alt="Chicken Salad Croissant"
+                    />
+                    <h3>Chicken Salad Croissant</h3>
+                    <p>
+                      Homemade chicken salad with pecans on a flaky croissant
+                    </p>
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/oriental-noodle.jpg"
+                      alt="Oriental Noodle Salad"
+                    />
+                    <h3>Oriental Noodle Salad</h3>
+                    <p>A customer favorite signature side</p>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/carrot-cake.jpg" alt="Carrot Cake" />
+                    <h3>Carrot Cake</h3>
+                    <p>Moist carrot cake with cream cheese frosting</p>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/coconut-cake.jpg" alt="Coconut Cake" />
+                    <h3>Coconut Cake</h3>
+                    <p>Light, fluffy coconut cake - a sweet treat</p>
+                  </div>
+                </div>
+                <button
+                  class="carousel-btn prev"
+                  onclick="moveCarousel('dishesCarousel', -1)"
+                  aria-label="Previous dish"
+                >
+                  ‹
+                </button>
+                <button
+                  class="carousel-btn next"
+                  onclick="moveCarousel('dishesCarousel', 1)"
+                  aria-label="Next dish"
+                >
+                  ›
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2>Our Story</h2>
+            <div class="story-content">
+              <p>
+                Cranberries restaurant is locally owned and operated by
+                husband-and-wife team, Tom and Nancy Elliott since January 2024.
+                We've been married 35 years, and have one daughter, Kristi, who
+                is a special education teacher.
+              </p>
+
+              <p>
+                We are Christians and enjoy sharing the love of Jesus Christ
+                with everyone we meet. The Great Smoky Mountains have been our
+                favorite vacation spot for 30+ years. We told each other that
+                we'd move to Tennessee when we retire. In 2023 we decided not to
+                wait any longer. With lots of prayers we sold our home, quit our
+                jobs, and moved to Johnson City, Tennessee, from Ohio where we
+                were born and raised. Each day is a blessing, and tomorrow is
+                not guaranteed.
+              </p>
+
+              <p>
+                We are excited to meet new people and look for ways to integrate
+                into the community we now call home. We joined Timberlake Church
+                in Gray, TN in July 2025. Our restaurant has been a Salvation
+                Army Angel Tree host site for two years. We've purchased and
+                given away Jericho Shriners Circus tickets for two years. We
+                participated in the American Red Cross Dine for Disaster on
+                March 27, 2025.
+              </p>
+
+              <p>
+                The restaurant has been established in Johnson City for over 20
+                years. Cranberries offers Salads, Cold or Hot Sandwiches,
+                Signature Sides, Soups, and Quiche made in our kitchen.
+                Everything is made in small batches, and we pride ourselves on
+                serving fresh and healthy food to our customers.
+              </p>
+            </div>
+          </div>
+          <div class="about-image">
+            <img
+              src="images/our-photo.jpg"
+              alt="Tom and Nancy Elliott, owners of Cranberries Cafe"
+            />
+            <p class="image-caption">Tom & Nancy Elliott</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+      <div class="container">
+        <h2>Our Menu</h2>
+        <p class="menu-intro">
+          Fresh, healthy food made in small batches daily. We offer gluten-free
+          options on select items.
+        </p>
+        <div class="menu-highlights">
+          <div class="menu-card">
+            <h3>Specialty Salads</h3>
+            <p>Super Salad, Chicken Salad, Cobb Salad, Chef Salad, and more</p>
+          </div>
+          <div class="menu-card">
+            <h3>Hand-Crafted Sandwiches</h3>
+            <p>
+              Cranberries' Club, Chicken Salad Croissant, Adult Grilled Cheese
+            </p>
+          </div>
+          <div class="menu-card">
+            <h3>Quiche & Soups</h3>
+            <p>Daily Quiche flavors, Tomato Bisque, and Soup of the Day</p>
+          </div>
+          <div class="menu-card">
+            <h3>Signature Sides</h3>
+            <p>
+              Oriental Noodle, Pasta Salad, Bacon Broccoli Cauliflower, and more
+            </p>
+          </div>
+        </div>
+        <div class="menu-cta">
+          <a
+            href="images/cranberries-menu.pdf"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-primary btn-large"
+            >View Full Menu</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Catering Section -->
+    <section id="catering" class="catering">
+      <div class="container">
+        <h2>Catering Services</h2>
+        <p class="section-intro">
+          Let us cater your next event! We provide fresh, delicious food for all
+          occasions. Please give us at least 24 hours notice for catering
+          orders.
+        </p>
+
+        <div class="catering-content">
+          <div class="catering-info">
+            <h3>Why Choose Cranberries Catering?</h3>
+            <ul>
+              <li>Fresh food made in small batches</li>
+              <li>Customizable menu options</li>
+              <li>Gluten-free options available</li>
+              <li>Professional, reliable service</li>
+              <li>Perfect for business meetings, events, and gatherings</li>
+            </ul>
+            <p class="catering-note">
+              <strong>Please note:</strong> We require at least 48 hours notice
+              for all catering orders.
+            </p>
+          </div>
+
+          <div class="catering-form">
+            <h3>Request Catering Information</h3>
+            <form id="cateringForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Name *</label>
+                  <input type="text" id="name" name="name" required />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email *</label>
+                  <input type="email" id="email" name="email" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone">Phone Number *</label>
+                  <input type="tel" id="phone" name="phone" required />
+                </div>
+                <div class="form-group">
+                  <label for="eventDate">Event Date *</label>
+                  <input type="date" id="eventDate" name="eventDate" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="eventLocation">Event Location *</label>
+                <input
+                  type="text"
+                  id="eventLocation"
+                  name="eventLocation"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="numberOfPeople">Number of People *</label>
+                <input
+                  type="number"
+                  id="numberOfPeople"
+                  name="numberOfPeople"
+                  min="1"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="foodItems">Food Items Ordered *</label>
+                <textarea
+                  id="foodItems"
+                  name="foodItems"
+                  rows="4"
+                  required
+                  placeholder="Please describe what you'd like to order or any special requests..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-large">
+                Submit Request
+              </button>
+              <p class="form-note">
+                We will contact you within 2 business days to confirm your
+                order.
+              </p>
+            </form>
+            <div id="formMessage" class="form-message"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+      <div class="container">
+        <h2>What Our Customers Say</h2>
+        <div class="reviews-carousel">
+          <div class="carousel" id="reviewsCarousel">
+            <div class="carousel-item active">
+              <div class="review">
+                <p class="review-text">
+                  "Best quiche in Johnson City! Fresh ingredients and always
+                  delicious. The oriental noodle salad is amazing too!"
+                </p>
+                <p class="review-author">- Sarah M.</p>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="review">
+                <p class="review-text">
+                  "Tom and Nancy are wonderful people who truly care about their
+                  customers. The food is always fresh and the service is
+                  excellent."
+                </p>
+                <p class="review-author">- John D.</p>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="review">
+                <p class="review-text">
+                  "Perfect spot for lunch! The chicken salad croissant is my
+                  favorite. Great atmosphere and friendly staff."
+                </p>
+                <p class="review-author">- Emily R.</p>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="review">
+                <p class="review-text">
+                  "We've been coming here for years. The tomato bisque soup is
+                  the best I've ever had. So glad Tom and Nancy kept this gem
+                  going!"
+                </p>
+                <p class="review-author">- Michael T.</p>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="review">
+                <p class="review-text">
+                  "Fantastic catering service! They catered our business meeting
+                  and everyone loved the food. Professional and delicious!"
+                </p>
+                <p class="review-author">- Jennifer L.</p>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-btn prev"
+            onclick="moveCarousel('reviewsCarousel', -1)"
+            aria-label="Previous review"
+          >
+            ‹
+          </button>
+          <button
+            class="carousel-btn next"
+            onclick="moveCarousel('reviewsCarousel', 1)"
+            aria-label="Next review"
+          >
+            ›
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Visit Us</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <h3>Address</h3>
+              <p>1904 Knob Creek Road, #5<br />Johnson City, TN 37604</p>
+            </div>
+            <div class="contact-item">
+              <h3>Phone</h3>
+              <p><a href="tel:4232828765">(423) 282-8765</a></p>
+            </div>
+            <div class="contact-item">
+              <h3>Hours</h3>
+              <p>Monday - Friday<br />11:00 AM - 3:00 PM</p>
+            </div>
+            <div class="contact-item">
+              <h3>Order Options</h3>
+              <p>Dine In | Carry Out | Catering | DoorDash</p>
+            </div>
+          </div>
+          <div class="map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3196.5467956896234!2d-82.35263492369447!3d36.31338797235447!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x885a8b1a8b1a8b1b%3A0x1a8b1a8b1a8b1a8b!2s1904%20Knob%20Creek%20Rd%2C%20Johnson%20City%2C%20TN%2037604!5e0!3m2!1sen!2sus!4v1234567890123"
+              width="100%"
+              height="400"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Cranberries Cafe Location"
+            >
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <img src="images/logo.jpg" alt="Cranberries Cafe" />
+          </div>
+          <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">Our Story</a>
+            <a href="#menu">Menu</a>
+            <a href="#catering">Catering</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <div class="footer-info">
+            <p>&copy; 2025 Cranberries Cafe. All rights reserved.</p>
+            <p>
+              1904 Knob Creek Road, #5 | Johnson City, TN 37604 | (423) 282-8765
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="index.js"></script>
+  </body>
+</html>
